@@ -1,0 +1,2 @@
+# Power-BI-Desktop-report-for-the-Telco-churn-project
+Churn Analysis: KPI cards, churn by contract and payment method, tenure counts, and slicers for churn, contract, internet service, and payment method. Customer Retention &amp; Cohort Analysis: a retention curve by tenure, a contract-by-churn matrix, churned customers by tenure, churn by charge band, and insights and High-Risk Segments: a churn heatmap 
